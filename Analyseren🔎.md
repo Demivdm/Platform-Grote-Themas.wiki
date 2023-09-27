@@ -32,7 +32,8 @@ Mocht er genoeg tijd zijn dan zouden we nog een functie kunnen toevoegen waarmee
 **Doelgroep**
 
 De doelgroep van dit platform zijn voornamelijk docenten van HvA (en eventueel docenten van andere scholen). Docenten krijgen via de website concrete inspiratie om moeilijke thema’s in hun lessen en projecten te verwerken. 
-Gemaakte afspraken
+
+**Gemaakte afspraken**
 
 •	23 december wordt het platform opgeleverd
 
