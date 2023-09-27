@@ -1,1 +1,43 @@
 # Analyseren
+
+Voor analyseren zijn we begonnen met een briefing van de opdrachtgever. Tijdens deze briefing hebben Amir en Demi aantekeningen gemaakt om later in de debriefing te verwerken.
+
+Vervolgens heeft Demi de debriefing geschreven en laten lezen door de rest van het groepje. Tristan en Amir hebben de debriefing doorgelezen en vervolgens heeft Demi de debriefing naar de opdrachtgever gestuurd. 
+
+## Debriefing
+
+**Belangrijke informatie**
+
+Deze opdracht is voor de opleiding CMD van de HvA. Het project zelf heet Platform Grote Thema’s. Op 25 september 2023 heeft er een briefing plaatsgevonden. Hieronder de samenvatting van deze briefing.
+Het groepje bestaat uit Amir Amerian, Tristan de Muijnck en Demi van der Maarl. Ons contactpersoon voor dit project is Irene Kamp. Al het contact gaat via de aangemaakte groep op Teams. De eerste oplevering zal op 12 oktober 2023 plaatsvinden.
+
+**Achtergrondinformatie**
+
+CMD is een ontwerpopleiding waar technologie, design en onderzoek samenkomen. Het doel van de opleiding is om verantwoordelijke studenten op te leiden die bewust zijn over verschillende maatschappelijke thema’s. Het kan een uitdaging zijn om les te geven over lastige thema’s. Daarom biedt CMD werkvormen voor docenten aan. De werkvormen zijn video’s met instructies waarbij docenten oefeningen aanbieden om moeilijke onderwerpen te bespreken in de klas. 
+
+**Opdrachtomschrijving en aanleiding**
+
+CMD wil een pagina waarop docenten ook zelf werkvormen kunnen uploaden (eventueel met een login systeem) om het doodbloeden van de website te voorkomen. 
+Op het moment is er een statische pagina waar een paar werkvormen op staan. De uitdaging van de pagina is dat het op het moment niet veel wordt gebruikt. Dit komt voornamelijk omdat er weinig video’s op staan en niemand er nieuwe video’s bij kunnen plaatsen. Om de website weer nieuw leven in te blazen, is er aan ons gevraagd of we een functie kunnen toevoegen zodat docenten ook zelf werkvormen kunnen uploaden.
+De aanleiding van dit project is dat er binnen de opleiding al aandacht wordt besteed aan Duurzaamheid, Diversiteit en Digitalisering (oftewel de 3D’s). Veel docenten willen aan de slag met de 3D’s in hun onderwijs, maar zijn nog opzoek naar een manier om die “moeilijke” thema’s bespreekbaar en toepasbaar te maken in lessen en tijdens projecten. 
+
+**Oplevering**
+
+Op 23 december leveren wij een toegankelijke pagina op waarop docenten werkvormen kunnen bekijken. Daarnaast kunnen ze via de zoekbalk ook werkvormen vinden. Verder kunnen docenten zelf werkvormen met een beschrijving erbij uploaden. De pagina wordt simpel en overzichtelijk zodat de gebruiker snel kan vinden waar diegene naar opzoek is. Voor het design houden we de huisstijl van de HvA aan. 
+
+**Randvoorwaarden**
+
+Mocht er genoeg tijd zijn dan zouden we nog een functie kunnen toevoegen waarmee de gebruiker werkvormen als favoriet kan markeren. Daarnaast zouden we nog een knop willen toevoegen waarmee docenten de werkvormen met elkaar kunnen delen.
+
+**Doelgroep**
+
+De doelgroep van dit platform zijn voornamelijk docenten van HvA (en eventueel docenten van andere scholen). Docenten krijgen via de website concrete inspiratie om moeilijke thema’s in hun lessen en projecten te verwerken. 
+Gemaakte afspraken
+
+•	23 december wordt het platform opgeleverd
+
+•	Er wordt gecommuniceerd via teams
+
+•	12 oktober 2023 10.00 op locatie bij CMD de eerste oplevering. 
+
+
