@@ -44,6 +44,8 @@ Gemaakte afspraken
 
 Na de briefing zijn we begonnen met het invullen van een teamcanvas. Omdat dit groepje nog niet eerder heeft samengewerkt, is het handig om een teamcanvas te maken, zodat we elkaars sterke en zwakke punten weten. Daarnaast hebben we een aantal afspraken gemaakt voor tijdens het project. Deze afspraken zijn gemaakt om het project soepeler te laten verlopen. Hieronder staat het ingevulde teamcanvas.
 
+[Miro canvas](https://miro.com/app/board/uXjVMh3dRDg=/?share_link_id=890522991454)
+
 ![image](https://github.com/Demivdm/Platform-Grote-Themas/assets/112861166/b68291d4-9c1c-434c-9389-03c8d27cb351)
 
 
