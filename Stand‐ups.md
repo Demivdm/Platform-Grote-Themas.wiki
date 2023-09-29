@@ -41,6 +41,8 @@ Voor de gezamenlijke opdracht zou een obstakel kunnen zijn de content relaties u
 
 * Wat ga je de komende dagen/vandaag doen?
 
+Gezamenlijk Figma link met Irene (opdrachtgever) delen en feedback krijgen op het design.
+
 **Amir:** 
 
 **Demi:** 
