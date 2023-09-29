@@ -25,7 +25,7 @@ Gezamenlijk het content model maken en wat userstories creëren.
 
 Voor de gezamenlijke opdracht zou een obstakel kunnen zijn de content relaties uitkiezen.
 
-**Amir:**Amir gebruikt vaker adobeXD dus het wordt puzzelen met Figma.(maar het komt goed)
+**Amir:** Amir gebruikt vaker adobeXD dus het wordt puzzelen met Figma.(maar het komt goed)
 
 **Demi:** Demi ziet geen obstakels bij haar huidige taken.
 
