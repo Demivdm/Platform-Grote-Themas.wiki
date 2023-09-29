@@ -41,3 +41,22 @@ Debriefing in teamschat sturen.
 
 ## Aantekeningen door Amir
 
+Doelgroep docenten van de HVA
+Docenten van de HVA kunnen inloggen
+
+de docenten nieuwe video kunnen posten.
+
+hoe kan je zelf iets uploaden?
+
+### design:
+
+In de detail pagina is het beter om in de hero section de beschrijving naar boven te brengen
+
+Switchen van contact persoon en faculteit met de beschrijving van boven naar beneden.
+
+### Uitlijning moet beter
+
+misschien beter uitklappen dan naar een detail pagina.
+
+4 sprints
+
