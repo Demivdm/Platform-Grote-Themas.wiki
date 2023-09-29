@@ -2,7 +2,7 @@
 
 ## De kleuren
 
-Voor de kleuren uit de huisstijl heeft Demi gecheckt of deze wel het juiste contrast hebben. Dit was niet voor alle kleuren zo.
+Voor de kleuren uit de huisstijl heeft Demi gecheckt of deze wel het juiste contrast hebben, omdat sommige kleuren wat donker leken. Dit was niet voor alle kleuren zo. Een hoger contrast is goed voor de leesbaarheid van de tekst op de website. Nu worden deze kleuren gebruikt voor borders, en daarom is het handig dat er een lichtere kleur tegen de donkere achtergrond wordt gekozen zodat de gebruiker de tags goed kan zien.
 
 ![image](https://github.com/Demivdm/Platform-Grote-Themas/assets/112861166/592fa304-bac0-4dba-b6dd-5bc9dbeb31fc)
 
