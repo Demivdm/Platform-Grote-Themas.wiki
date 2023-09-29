@@ -48,7 +48,6 @@ Voor de gezamenlijke opdracht zou een obstakel kunnen zijn de content relaties u
 
 * Welke obstakels zijn er bij je huidige taken?
 
-Voor de gezamenlijke opdracht zou een obstakel kunnen zijn de content relaties uitkiezen.
 
 **Amir:** 
 
