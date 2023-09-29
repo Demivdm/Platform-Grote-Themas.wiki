@@ -41,13 +41,13 @@ Voor de gezamenlijke opdracht zou een obstakel kunnen zijn de content relaties u
 
 * Wat ga je de komende dagen/vandaag doen?
 
-Gezamenlijk Figma link met Irene (opdrachtgever) delen en feedback krijgen op het design.
+Gezamenlijk Figma link met Irene (opdrachtgever) delen en feedback vragen op het design.
 
-**Amir:** 
+**Amir:** Feedback van ontwerp verwerken.
 
-**Demi:** Weekend vieren, en dan maandag 1 oktober met het hele groepje de code taken pokeren.
+**Demi:** De komende dagen gaat Demi weekend vieren, en dan maandag 1 oktober met het hele groepje de code taken pokeren.
 
-**Tristan:** 
+**Tristan:** Tristan was ziek vandaag.
 
 * Welke obstakels zijn er bij je huidige taken?
 
