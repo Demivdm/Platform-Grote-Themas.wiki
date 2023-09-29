@@ -33,9 +33,9 @@ Voor de gezamenlijke opdracht zou een obstakel kunnen zijn de content relaties u
 
 * Wat heb je gister gedaan?
 
-**Amir:**
+**Amir:** Amir heeft het uploadformulier en upload bevestiging ontworpen. Figma blijft lastig maar het gaat wel al beter. Amir heeft het uiteindelijk wel voor elkaar gekregen om te werken met Figma.
  
-**Demi:** 
+**Demi:** Demi heeft de homepage en detailpagina ontworpen. Feedback gegeven op de andere designs (van Tristan en Amir). 
 
 **Tristan:** Tristan was ziek deze dag. 
 
