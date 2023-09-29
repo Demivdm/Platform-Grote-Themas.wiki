@@ -29,6 +29,31 @@ Voor de gezamenlijke opdracht zou een obstakel kunnen zijn de content relaties u
 
 **Demi:** Demi ziet geen obstakels bij haar huidige taken.
 
+## 29 september 2023
+
+* Wat heb je gister gedaan?
+
+**Amir:** 
+**Demi:** 
+
+**Tristan:** Tristan was ziek deze dag. 
+
+* Wat ga je de komende dagen/vandaag doen?
+
+**Amir:** 
+
+**Demi:** 
+
+**Tristan:** 
+
+* Welke obstakels zijn er bij je huidige taken?
+
+Voor de gezamenlijke opdracht zou een obstakel kunnen zijn de content relaties uitkiezen.
+
+**Amir:** 
+
+**Demi:** 
+
 ## Bronnen
 
 [Tips voor een effectieve stand up](https://skepp.nl/nl/blog/kantoorruimtetips/hoe-houd-je-een-effectieve-stand-up-online-of-op-kantoor)
