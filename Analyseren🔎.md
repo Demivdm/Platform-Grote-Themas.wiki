@@ -2,7 +2,9 @@
 
 Voor analyseren zijn we begonnen met een briefing van de opdrachtgever. Tijdens deze briefing hebben Amir en Demi aantekeningen gemaakt om later in de debriefing te verwerken.
 
-Vervolgens heeft Demi de debriefing geschreven en laten lezen door de rest van het groepje. Tristan en Amir hebben de debriefing doorgelezen en vervolgens heeft Demi de debriefing naar de opdrachtgever gestuurd. 
+Vervolgens heeft Demi de debriefing geschreven en laten lezen door de rest van het groepje. Tristan en Amir hebben de debriefing doorgelezen en daarna heeft Demi de debriefing naar de opdrachtgever gestuurd. 
+
+![image](https://github.com/Demivdm/Platform-Grote-Themas/assets/112861166/8f29b0de-9efe-4b6b-8d3f-aa99185b617c)
 
 ## Debriefing
 
@@ -39,7 +41,8 @@ De doelgroep van dit platform zijn voornamelijk docenten van HvA (en eventueel d
 
 •	Er wordt gecommuniceerd via teams
 
-•	12 oktober 2023 10.00 op locatie bij CMD de eerste oplevering. 
+•	12 oktober 2023 10.00 op locatie bij CMD de eerste oplevering.
+
 
 ## Teamcanvas
 
