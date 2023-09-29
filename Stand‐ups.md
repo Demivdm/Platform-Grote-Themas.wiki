@@ -33,7 +33,8 @@ Voor de gezamenlijke opdracht zou een obstakel kunnen zijn de content relaties u
 
 * Wat heb je gister gedaan?
 
-**Amir:** 
+**Amir:**
+ 
 **Demi:** 
 
 **Tristan:** Tristan was ziek deze dag. 
