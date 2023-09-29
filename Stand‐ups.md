@@ -45,12 +45,13 @@ Gezamenlijk Figma link met Irene (opdrachtgever) delen en feedback krijgen op he
 
 **Amir:** 
 
-**Demi:** 
+**Demi:** Weekend vieren, en dan maandag 1 oktober met het hele groepje de code taken pokeren.
 
 **Tristan:** 
 
 * Welke obstakels zijn er bij je huidige taken?
 
+Op het moment zijn er geen obstakels.
 
 **Amir:** 
 
