@@ -14,7 +14,12 @@ Voor de kleuren uit de huisstijl heeft Demi gecheckt of deze wel het juiste cont
 
 ![image](https://github.com/Demivdm/Platform-Grote-Themas/assets/112861166/90eac98b-33a7-4c01-9c13-7384da5eccd1)
 
+![image](https://github.com/Demivdm/Platform-Grote-Themas/assets/112861166/0a2b78ea-9b37-4849-843d-7b02314bee76)
+
 ![image](https://github.com/Demivdm/Platform-Grote-Themas/assets/112861166/97694d41-400c-4484-b4c6-7647502308ab)
+
+
+
 
 
 Klik [hier](https://www.figma.com/file/xnpcOdMbPP6L1RTVPIAsKC/Platform-Grote-Thema's-prototype?type=design&node-id=0-1&mode=design&t=hzLggzpPDvLiwPuq-0) voor de link naar Figma.
