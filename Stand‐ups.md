@@ -51,11 +51,8 @@ Gezamenlijk Figma link met Irene (opdrachtgever) delen en feedback vragen op het
 
 * Welke obstakels zijn er bij je huidige taken?
 
-Op het moment zijn er geen obstakels.
+Op het moment zijn er geen obstakels. Een ander obstakel zou kunnen zijn dat we moeten wachten op de feedback van Irene.
 
-**Amir:** 
-
-**Demi:** 
 
 ## Bronnen
 
