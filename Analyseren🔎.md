@@ -1,8 +1,12 @@
 # Analyseren
 
-Voor analyseren zijn we begonnen met een briefing van de opdrachtgever. Tijdens deze briefing hebben Amir en Demi aantekeningen gemaakt om later in de debriefing te verwerken.
+Voor analyseren zijn we begonnen met een briefing van de opdrachtgever. Tijdens deze briefing hebben Amir en Demi aantekeningen(LINK NAAR AANTEKENINGEN) gemaakt om later in de debriefing te verwerken.
 
-Vervolgens heeft Demi de debriefing geschreven en laten lezen door de rest van het groepje. Tristan en Amir hebben de debriefing doorgelezen en daarna heeft Demi de debriefing naar de opdrachtgever gestuurd. 
+Vervolgens heeft Demi de debriefing geschreven en laten lezen door de rest van het groepje. 
+
+![image](https://github.com/Demivdm/Platform-Grote-Themas/assets/112861166/9fe2bf81-9cf7-41aa-a489-b4ab58d5d231)
+
+Tristan en Amir hebben de debriefing doorgelezen en daarna heeft Demi de debriefing naar de opdrachtgever gestuurd. 
 
 ![image](https://github.com/Demivdm/Platform-Grote-Themas/assets/112861166/8f29b0de-9efe-4b6b-8d3f-aa99185b617c)
 
