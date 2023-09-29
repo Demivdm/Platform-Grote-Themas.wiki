@@ -12,3 +12,6 @@ Voor de kleuren uit de huisstijl heeft Demi gecheckt of deze wel het juiste cont
 
 Klik [hier](https://www.figma.com/file/xnpcOdMbPP6L1RTVPIAsKC/Platform-Grote-Thema's-prototype?type=design&node-id=0-1&mode=design&t=hzLggzpPDvLiwPuq-0) voor de link naar Figma.
 
+## Bronnen
+
+[contrast ratio](https://www.siegemedia.com/contrast-ratio)
