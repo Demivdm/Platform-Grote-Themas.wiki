@@ -38,3 +38,6 @@ In deze week de vormgeving af hebben.
 12 oktober. 10 uur af spreken om eerste keer op te leveren op locatie bij cmd.
 
 Debriefing in teamschat sturen. 
+
+## Aantekeningen door Amir
+
