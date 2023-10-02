@@ -47,6 +47,8 @@ Gezamenlijk ver met het maken van de planning
 
 **Demi:** Homepage data ophalen en de data in Hygraph zetten.
 
+**Tristan:** Tristan was ziek op deze dag.
+
 
 * Welke obstakels zijn er bij je huidige taken?
 
@@ -56,7 +58,7 @@ Op het moment zijn er geen obstakels. Een ander obstakel zou kunnen zijn dat we 
 
 * Wat heb je vandaag gedaan?
 
-we hebben gezamenlijk gekeken naar welke gedeelten van de code we konden hergebruiken. Het antwoord is niks want de zoek functie en de filter functie die we nodig hebben is gemaakt met typescript. en wij willen geen typescript.
+we hebben gezamenlijk gekeken naar welke gedeelten van de code we konden hergebruiken. Het antwoord is minder dan we op hoopte want de zoek functie en de filter functie die we nodig hebben is gemaakt met typescript. en wij willen geen typescript. Wel hebben we de achtergrond kunnen gebruiken.
 
 **Amir:** Aanwezig bij de talk over Svelte, en hij heeft hygraph geaccepteerd.
  
