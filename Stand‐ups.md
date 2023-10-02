@@ -72,11 +72,11 @@ Op het moment zijn er geen obstakels. Een ander obstakel zou kunnen zijn dat we 
 
 * Welke obstakels zijn er bij je huidige taken?
 
-** Amir: ** Amir weet niet goed hoe hij data moet versturen. Hij moet nog uitzoeken hoe het werkt met de backend.
+**Amir:** Amir weet niet goed hoe hij data moet versturen. Hij moet nog uitzoeken hoe het werkt met de backend.
 
-** Demi: ** Demi weet nog niet hoe ze data ophaalt met hygraph.
+**Demi:** Demi weet nog niet hoe ze data ophaalt met hygraph.
 
-** Tristan** Tristans obstakel is het maken van de login in javascript.
+**Tristan** Tristans obstakel is het maken van de login in javascript.
 
 
 ## Bronnen
