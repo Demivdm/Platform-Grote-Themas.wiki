@@ -53,6 +53,30 @@ Gezamenlijk Figma link met Irene (opdrachtgever) delen en feedback vragen op het
 
 Op het moment zijn er geen obstakels. Een ander obstakel zou kunnen zijn dat we moeten wachten op de feedback van Irene.
 
+## 2 oktober 2023
+
+* Wat heb je vandaag gedaan?
+
+**Amir:** Amir heeft het uploadformulier en upload bevestiging ontworpen. Figma blijft lastig maar het gaat wel al beter. Amir heeft het uiteindelijk wel voor elkaar gekregen om te werken met Figma.
+ 
+**Demi:** Aanpassingen gemaakt in het design. Ik heb de feedback van Irene verwerkt op. 
+
+**Tristan:** Tristan was ziek deze dag. 
+
+* Wat ga je de komende dagen/vandaag doen?
+
+Gezamenlijk Figma link met Irene (opdrachtgever) delen en feedback vragen op het design.
+
+**Amir:** Feedback van ontwerp verwerken.
+
+**Demi:** De komende dagen gaat Demi weekend vieren, en dan maandag 1 oktober met het hele groepje de code taken pokeren.
+
+**Tristan:** Tristan was ziek vandaag.
+
+* Welke obstakels zijn er bij je huidige taken?
+
+Op het moment zijn er geen obstakels. Een ander obstakel zou kunnen zijn dat we moeten wachten op de feedback van Irene.
+
 
 ## Bronnen
 
