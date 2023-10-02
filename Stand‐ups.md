@@ -56,6 +56,8 @@ Op het moment zijn er geen obstakels. Een ander obstakel zou kunnen zijn dat we 
 
 * Wat heb je vandaag gedaan?
 
+we hebben gezamenlijk gekeken naar welke gedeelten van de code we konden hergebruiken. Het antwoord is niks want de zoek functie en de filter functie die we nodig hebben is gemaakt met typescript. en wij willen geen typescript.
+
 **Amir:** Aanwezig bij de talk over Svelte, en hij heeft hygraph geaccepteerd.
  
 **Demi:** Aanpassingen gemaakt in het design. Ik heb de feedback van Irene verwerkt op. 
