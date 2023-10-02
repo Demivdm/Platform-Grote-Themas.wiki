@@ -39,15 +39,14 @@ Voor de gezamenlijke opdracht zou een obstakel kunnen zijn de content relaties u
 
 **Tristan:** Tristan was ziek deze dag. 
 
-* Wat ga je de komende dagen/vandaag doen?
+* Wat ga je vandaag doen?
 
-Gezamenlijk Figma link met Irene (opdrachtgever) delen en feedback vragen op het design.
+Gezamenlijk ver met het maken van de planning
 
 **Amir:** Feedback van ontwerp verwerken.
 
-**Demi:** De komende dagen gaat Demi weekend vieren, en dan maandag 1 oktober met het hele groepje de code taken pokeren.
+**Demi:** Homepage data ophalen en de data in Hygraph zetten.
 
-**Tristan:** Tristan was ziek vandaag.
 
 * Welke obstakels zijn er bij je huidige taken?
 
@@ -57,25 +56,27 @@ Op het moment zijn er geen obstakels. Een ander obstakel zou kunnen zijn dat we 
 
 * Wat heb je vandaag gedaan?
 
-**Amir:** Amir heeft het uploadformulier en upload bevestiging ontworpen. Figma blijft lastig maar het gaat wel al beter. Amir heeft het uiteindelijk wel voor elkaar gekregen om te werken met Figma.
+**Amir:** Aanwezig bij de talk over Svelte, en hij heeft hygraph geaccepteerd.
  
 **Demi:** Aanpassingen gemaakt in het design. Ik heb de feedback van Irene verwerkt op. 
 
-**Tristan:** Tristan was ziek deze dag. 
+**Tristan:** Tristan heeft het figma design aangepast op basis van de gegeven feedback. Global css gemaakt en naar Amir gestuurd. 
 
-* Wat ga je de komende dagen/vandaag doen?
+* Wat ga je de komende dagen doen?
 
-Gezamenlijk Figma link met Irene (opdrachtgever) delen en feedback vragen op het design.
-
-**Amir:** Feedback van ontwerp verwerken.
+**Amir:** Feedback van Irene verwerken verder de Global css opzetten en het werkvorm upload formulier maken.
 
 **Demi:** De komende dagen gaat Demi weekend vieren, en dan maandag 1 oktober met het hele groepje de code taken pokeren.
 
-**Tristan:** Tristan was ziek vandaag.
+**Tristan:** Tristan gaat zich bezig houden met het login en registratie proces. Hij zegt dat dit woensdag af gaat zijn.
 
 * Welke obstakels zijn er bij je huidige taken?
 
-Op het moment zijn er geen obstakels. Een ander obstakel zou kunnen zijn dat we moeten wachten op de feedback van Irene.
+** Amir: ** Amir weet niet goed hoe hij data moet versturen. Hij moet nog uitzoeken hoe het werkt met de backend.
+
+** Demi: ** Demi weet nog niet hoe ze data ophaalt met hygraph.
+
+** Tristan** Tristans obstakel is het maken van de login in javascript.
 
 
 ## Bronnen
