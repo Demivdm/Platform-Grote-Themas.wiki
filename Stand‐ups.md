@@ -88,27 +88,29 @@ we hebben gezamenlijk gekeken naar welke gedeelten van de code we konden hergebr
 
 Tristan en Amir hebben vandaag een design review gehad. We hebben feedback gekregen van klasgenoten op het design. De feedback was voornamelijk dat er geen terug knop is voor de login pagina.
 
-**Amir:** Feedback van de opdrachtgever verwerkt. Ook een deel van de feedback van klasgenoten verwerkt
+**Amir:** Feedback van de opdrachtgever verwerkt. Ook een deel van de feedback van klasgenoten over het design verwerkt
  
-**Demi:** Tristan heeft Demi als tip gegeven dat je rechts bij de documentatie van de play ground kan kijken.
+**Demi:** Demi heeft vandaag de ingeschoten issues over het design doorgelezen. 
 
-**Tristan:** Tristan heeft login en registratie gemaakt. Er wordt geen systeem met php gemaakt. Maar het idee is veranderd naar de gebruikers in laten loggen met een link.  Hij is ook bezig met lokaal data aanmaken zodat het makkelijk overgezet kan worden
+**Tristan:** Tristan heeft login en registratie gemaakt. Er wordt geen systeem met php gemaakt. Maar het idee is veranderd naar de gebruikers in laten loggen met een link.  Hij is ook bezig met lokaal data aanmaken (Hij kan nog niet in hygraph)zodat het makkelijk overgezet kan worden
 
 * Wat ga je de komende dagen doen?
 
+ Er wordt een bestand aangemaakt waar alle queries in komt. Dit bestand wordt vervolgens geëxporteerd naar het bestand waar de homepage zelf staat. 
+
 **Amir:** Amir gaat verder met het upload formulier.
 
-**Demi:** Demi gaat verder met de homepage. De data ophalen. Homepage design aanpassen.
+**Demi:** Demi gaat verder met de homepage. De data ophalen vanuit hygraph. Homepage design aanpassen. 
 
-**Tristan:** Magic link toevoegen aan het registratie formulier. En de documentatie hiervan lezen
+**Tristan:** Magic link toevoegen aan het registratie formulier. En de documentatie hiervan lezen.
 
 * Welke obstakels zijn er bij je huidige taken?
 
 **Amir:** Amir weet nog niet hoe je de data kan versturen via een formulier. Hij is opzoek naar een optie zonder typescript.
 
-**Demi:** Demi weet nog niet hoe ze data ophaalt met hygraph. Ik heb hygraph, query bestand maken en exporten naar een ander bestand.
+**Demi:** Demi weet nog niet hoe ze data ophaalt met hygraph. Tristan heeft Demi als tip gegeven dat je rechts bij de documentatie van de playground kan kijken.
 
-**Tristan** Nee geen obstakels.
+**Tristan:** Nee geen obstakels.
 
 ## Bronnen
 
