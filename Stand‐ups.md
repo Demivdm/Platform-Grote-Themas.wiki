@@ -86,7 +86,7 @@ we hebben gezamenlijk gekeken naar welke gedeelten van de code we konden hergebr
 
 * Wat heb je vandaag gedaan?
 
-Tristan en Amir hebben vandaag een design review gehad. We hebben feedback gekregen van klasgenoten op het design. De feedback was voornamelijk dat er geen terug knop is voor de login pagina.
+Tristan en Amir hebben vandaag een design review gehad. We hebben feedback gekregen van klasgenoten op het design. De feedback was voornamelijk dat er geen terug knop is voor de login pagina. Zie voor alle feedback [de issues.](https://github.com/Demivdm/Platform-Grote-Themas/issues)
 
 **Amir:** Feedback van de opdrachtgever verwerkt. Ook een deel van de feedback van klasgenoten over het design verwerkt
  
