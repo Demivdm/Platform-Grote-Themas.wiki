@@ -82,6 +82,33 @@ we hebben gezamenlijk gekeken naar welke gedeelten van de code we konden hergebr
 
 **Tristan** Tristans obstakel is het maken van de login in javascript.
 
+## 4 oktober 2023
+
+* Wat heb je vandaag gedaan?
+
+Tristan en Amir hebben vandaag een design review gehad. We hebben feedback gekregen van klasgenoten op het design. De feedback was voornamelijk dat er geen terug knop is voor de login pagina.
+
+**Amir:** Feedback van de opdrachtgever verwerkt. Ook een deel van de feedback van klasgenoten verwerkt
+ 
+**Demi:** Tristan heeft Demi als tip gegeven dat je rechts bij de documentatie van de play ground kan kijken.
+
+**Tristan:** Tristan heeft login en registratie gemaakt. Er wordt geen systeem met php gemaakt. Maar het idee is veranderd naar de gebruikers in laten loggen met een link.  Hij is ook bezig met lokaal data aanmaken zodat het makkelijk overgezet kan worden
+
+* Wat ga je de komende dagen doen?
+
+**Amir:** Amir gaat verder met het upload formulier.
+
+**Demi:** Demi gaat verder met de homepage. De data ophalen. Homepage design aanpassen.
+
+**Tristan:** Magic link toevoegen aan het registratie formulier. En de documentatie hiervan lezen
+
+* Welke obstakels zijn er bij je huidige taken?
+
+**Amir:** Amir weet nog niet hoe je de data kan versturen via een formulier. Hij is opzoek naar een optie zonder typescript.
+
+**Demi:** Demi weet nog niet hoe ze data ophaalt met hygraph. Ik heb hygraph, query bestand maken en exporten naar een ander bestand.
+
+**Tristan** Nee geen obstakels.
 
 ## Bronnen
 
