@@ -136,7 +136,7 @@ We hebben vandaag de checkpoints gedaan. Amir is eindelijk toegevoegd aan Hygrap
 
 **Amir:** Hygraph kan een probleem zijn, hij weet nog niet hoe het werkt. Daarnaast zou Sveltekit een probleem kunnen zijn.
 
-**Demi:** Demi heeft moeite met de bestandsindeling. Demi moet misschien om hulp vragen.
+**Demi:** Demi heeft moeite met de bestandsindeling. Demi moet misschien om hulp vragen. functie aanmaken met query erin. 
 
 **Tristan:** Hopelijk over alle obstakels heen.
 
