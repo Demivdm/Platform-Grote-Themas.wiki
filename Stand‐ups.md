@@ -114,31 +114,31 @@ Tristan en Amir hebben vandaag een design review gehad. We hebben feedback gekre
 
 ## 6 oktober 2023
 
-* Wat heb je vandaag gedaan?
+* Wat heb je vandaag/gister gedaan?
 
+We hebben vandaag de checkpoints gedaan. Amir is eindelijk toegevoegd aan Hygraph.
 
-**Amir:**
+**Amir:** Feedback voor uploadformulier verwerkt. En gevraagd om feedback aan teamgenoten. Amir heeft een aantal input velden op de pagina gezet.
 
-**Demi:** 
+**Demi:** Query gemaakt. Demi moet de query nog in Svelte  zien te krijgen. Verder heeft Demi wat design feedback verwerkt en een aantal issues gesloten.
 
-**Tristan:** 
+**Tristan:** Typescript login omgezet naar javascript. Vervolgens heeft hij een andere manier gevonden om de login te maken. Het login formulier werkt nu, user informatie is overal beschikbaar.
 
 * Wat ga je de komende dagen doen?
 
+**Amir:** Uploadformulier werkend krijgen. 
 
-**Amir:** 
+**Demi:** Queries toevoegen aan homepage in Svelte.
 
-**Demi:** 
-
-**Tristan:** 
+**Tristan:** uitlog knop maken, in de layout. uitlogknop in de nav zetten.
 
 * Welke obstakels zijn er bij je huidige taken?
 
-**Amir:** 
+**Amir:** Hygraph kan een probleem zijn, hij weet nog niet hoe het werkt. Daarnaast zou Sveltekit een probleem kunnen zijn.
 
-**Demi:** 
+**Demi:** Demi heeft moeite met de bestandsindeling. Demi moet misschien om hulp vragen.
 
-**Tristan:** 
+**Tristan:** Hopelijk over alle obstakels heen.
 
 ## Bronnen
 
