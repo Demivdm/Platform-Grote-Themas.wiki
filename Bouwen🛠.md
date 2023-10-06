@@ -25,3 +25,6 @@ De tweede optie voor het inloggen is het gebruiken van magic links. Bij magic li
 ## Amir's bouw proces
 
 Ik ben begonnen met het opzetten van de code omgeving, maar omdat we een merge conflict hebben gehad, moesten we weer vanaf het begin beginnen, dus heeft tristan weer een code omgeving opgezet.
+
+Ik heb nu op basis van deze bron een formulier in svelte gebouwd
+https://www.youtube.com/watch?v=5bpYWxq7seo&t=83s
