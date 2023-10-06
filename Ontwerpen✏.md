@@ -19,6 +19,11 @@ Voor de kleuren uit de huisstijl heeft Demi gecheckt of deze wel het juiste cont
 ![image](https://github.com/Demivdm/Platform-Grote-Themas/assets/112861166/97694d41-400c-4484-b4c6-7647502308ab)
 
 
+## feedback van de opdrachtgever op design
+
+Toen de eerste versie van het design klaar was hebben de opdrachtgever hiervan op de hoogte gesteld. En daarnaast hebben we feedback gevraagd aan Irene.
+
+![image](https://github.com/Demivdm/Platform-Grote-Themas/assets/112861166/33826745-9422-439c-afcf-cc5d52fcfe64)
 
 
 
