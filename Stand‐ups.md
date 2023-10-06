@@ -112,6 +112,34 @@ Tristan en Amir hebben vandaag een design review gehad. We hebben feedback gekre
 
 **Tristan:** Nee geen obstakels.
 
+## 6 oktober 2023
+
+* Wat heb je vandaag gedaan?
+
+
+**Amir:**
+
+**Demi:** 
+
+**Tristan:** 
+
+* Wat ga je de komende dagen doen?
+
+
+**Amir:** 
+
+**Demi:** 
+
+**Tristan:** 
+
+* Welke obstakels zijn er bij je huidige taken?
+
+**Amir:** 
+
+**Demi:** 
+
+**Tristan:** 
+
 ## Bronnen
 
 [Tips voor een effectieve stand up](https://skepp.nl/nl/blog/kantoorruimtetips/hoe-houd-je-een-effectieve-stand-up-online-of-op-kantoor)
