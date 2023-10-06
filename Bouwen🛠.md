@@ -7,3 +7,12 @@ Eerst moest ik erachter komen hoe Hygraph werkt. Na wat stoeien met het programm
 ### Bronnen
 
 https://hygraph.com/docs/guides/schema/components
+
+## Tristan's bouw proces
+
+Ik ben aan de slag gegaan met het maken van de login voor de website. Ik heb hierbij gekeken naar de mogelijkheden en heb gekozen tussen twee opties. 
+
+Een van deze opties is het gebruiken van een email/password combo. Deze lijst komt dan in Hygraph te staan en bij elke inlogpoging vergelijk ik dan de ingevulde waardes met de waardes uit Hygraph. Deze manier brengt risico met zich mee, omdat mogelijke database leaks toegang kunnen geven tot alle accounts. Dit is de reden dat ik heb gekozen voor de tweede optie voor inloggen.
+
+### Supabase - Magic links
+De tweede optie voor het inloggen is het gebruiken van magic links. Bij magic links wordt er geen gebruik gemaakt van een email/password combinatie, maar wordt er enkel gebruik gemaakt van een email om in te loggen. Er wordt tijdens het inloggen een code aangemaakt waar de user mee kan worden geverifieerd. Zodra de gebruiker op de link in de email klikt, wordt de gebruiker doorverwezen naar de website waar ze nu ingelogd zijn. Deze manier zorgt ervoor dat er minder gevolgen zitten op het lekken van de database, omdat deze enkel uit emailadressen bestaat. Ook maakt deze manier het makkelijker voor gebruikers om in te loggen, omdat ze geen wachtwoord hoeven te onthouden.
