@@ -18,3 +18,10 @@ Een van deze opties is het gebruiken van een email/password combo. Deze lijst ko
 De tweede optie voor het inloggen is het gebruiken van magic links. Bij magic links wordt er geen gebruik gemaakt van een email/password combinatie, maar wordt er enkel gebruik gemaakt van een email om in te loggen. Er wordt tijdens het inloggen een code aangemaakt waar de user mee kan worden geverifieerd. Zodra de gebruiker op de link in de email klikt, wordt de gebruiker doorverwezen naar de website waar ze nu ingelogd zijn. Deze manier zorgt ervoor dat er minder gevolgen zitten op het lekken van de database, omdat deze enkel uit emailadressen bestaat. Ook maakt deze manier het makkelijker voor gebruikers om in te loggen, omdat ze geen wachtwoord hoeven te onthouden.
 
 <img width="836" alt="image" src="https://github.com/Demivdm/Platform-Grote-Themas/assets/43402897/65c1d2fb-67a7-41fd-b373-cf01f4632930">
+
+
+# Bouwen
+
+## Amir's bouw proces
+
+Ik ben begonnen met het opzetten van de code omgeving, maar omdat we een merge conflict hebben gehad, moesten we weer vanaf het begin beginnen, dus heeft tristan weer een code omgeving opgezet.
