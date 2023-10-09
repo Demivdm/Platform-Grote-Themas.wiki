@@ -66,3 +66,10 @@ Als gebruiker van platform grote thema's wil ik werkvormen kunnen vinden die pas
 
 Als gebruiker van platform grote thema's wil ik tags kunnen aanklikken om de werkvormen te filteren. 
 
+## Deeltaak: content first
+
+Amir en Demi zijn begonnen met het inventariseren van alle pagina's vervolgens hebben we hiervan een structuur gemaakt (op de manier waarop een gebruiker door de pagina heen zou gaan). Vervolgens hebben we per pagina gekeken welke data erop komt en welke datatype dit zou zijn volgens Hygraph. Op het begin was het nogal lastig omdat we niet wisten welke soorten datatype er waren. Uiteindelijk hebben we gekeken naar welke datatype we wel kenden en hebben deze toegewezen aan bepaalde elementen op de pagina. Hieronder staat het complete content datamodel.
+
+![datamodel](https://github.com/Demivdm/Platform-Grote-Themas/assets/112861166/5f3eb9d1-0032-442a-a80e-374931b3c487)
+
+
