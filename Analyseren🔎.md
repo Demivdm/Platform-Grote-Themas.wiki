@@ -56,7 +56,17 @@ Na de briefing zijn we begonnen met het invullen van een teamcanvas. Omdat dit g
 
 ![image](https://github.com/Demivdm/Platform-Grote-Themas/assets/112861166/b68291d4-9c1c-434c-9389-03c8d27cb351)
 
-## userstories:
+## userstories en epics:
+
+### Epics
+
+**Wat is een epic?**
+
+Een epic is omschrijving voor een groot gedeelte van de opdracht. Deze epic kan in kleinere taken en user stories worden verdeeld.
+
+De epic van dit project is dat er een platform moet komen waarop docenten werkvormen kunnen bekijken en toevoegen.
+
+### userstories
 
 Als gebruiker van platform grote thema's wil ik video's kunnen uploaden.
 
