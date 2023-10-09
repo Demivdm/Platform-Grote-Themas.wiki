@@ -140,6 +140,61 @@ We hebben vandaag de checkpoints gedaan. Amir is eindelijk toegevoegd aan Hygrap
 
 **Tristan:** Hopelijk over alle obstakels heen.
 
+## 2 oktober 2023
+
+* Wat heb je vandaag gedaan?
+
+we hebben gezamenlijk gekeken naar welke gedeelten van de code we konden hergebruiken. Het antwoord is minder dan we op hoopte want de zoek functie en de filter functie die we nodig hebben is gemaakt met typescript. en wij willen geen typescript. Wel hebben we de achtergrond kunnen gebruiken.
+
+**Amir:** Aanwezig bij de talk over Svelte, en hij heeft hygraph geaccepteerd.
+ 
+**Demi:** Aanpassingen gemaakt in het design. Ik heb de feedback van Irene verwerkt op. 
+
+**Tristan:** Tristan heeft het figma design aangepast op basis van de gegeven feedback. Global css gemaakt en naar Amir gestuurd. 
+
+* Wat ga je de komende dagen doen?
+
+**Amir:** Feedback van Irene verwerken verder de Global css opzetten en het werkvorm upload formulier maken.
+
+**Demi:** De komende dagen gaat Demi weekend vieren, en dan maandag 1 oktober met het hele groepje de code taken pokeren.
+
+**Tristan:** Tristan gaat zich bezig houden met het login en registratie proces. Hij zegt dat dit woensdag af gaat zijn.
+
+* Welke obstakels zijn er bij je huidige taken?
+
+**Amir:** Amir weet niet goed hoe hij data moet versturen. Hij moet nog uitzoeken hoe het werkt met de backend.
+
+**Demi:** Demi weet nog niet hoe ze data ophaalt met hygraph.
+
+**Tristan** Tristans obstakel is het maken van de login in javascript.
+
+## 10 oktober 2023
+
+* Wat heb je vandaag gedaan?
+
+
+**Amir:** 
+
+**Demi:** 
+
+**Tristan:**
+
+* Wat ga je de komende dagen doen?
+
+**Amir:** 
+
+**Demi:** 
+
+**Tristan:** 
+
+* Welke obstakels zijn er bij je huidige taken?
+
+**Amir:** 
+
+**Demi:** 
+
+**Tristan:**
+
 ## Bronnen
 
 [Tips voor een effectieve stand up](https://skepp.nl/nl/blog/kantoorruimtetips/hoe-houd-je-een-effectieve-stand-up-online-of-op-kantoor)
