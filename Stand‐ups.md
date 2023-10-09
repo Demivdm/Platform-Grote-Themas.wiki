@@ -170,30 +170,33 @@ we hebben gezamenlijk gekeken naar welke gedeelten van de code we konden hergebr
 
 ## 10 oktober 2023
 
-* Wat heb je vandaag gedaan?
+* Wat heb je de afgelopen dagen/vandaag gedaan?
 
+Afgelopen vrijdag hebben we het met Suus over het formulier gehad. We dachten dat dit dynamische data moest zijn. Toen kwamen we erachter dat het formulier ook statische data kan zijn die ergens heen wordt gestuurd. Ook zijn we vandaag toegevoegd aan de cms waar de opdrachtgever ook in werkt. 
 
-**Amir:** 
+**Amir:** Amir heeft het formulier gemaakt. Het design is geïmplementeerd.
 
-**Demi:** 
+**Demi:** Demi heeft vandaag de talk gevolgd. Verder is ze bezig geweest met het ophalen van data.
 
-**Tristan:**
+**Tristan:** Tristan was ziek en zijn taken zijn dezelfde status als bij de afgelopen stand up.
 
 * Wat ga je de komende dagen doen?
 
-**Amir:** 
+**Amir:** Amir gaat verder met responsive maken van het design. Iconen bij het formulier zetten. Animaties toevoegen aan het formulier. Bevestiging pagina maken. 
 
-**Demi:** 
+**Demi:** Verder met het ophalen van de data, en beginnen met het stylen van de pagina.
 
-**Tristan:** 
+**Tristan:** Tristan is voor nu ziek, we weten nog niet wanneer hij beter is. Eventueel wilde hij nog helpen met het uitzoeken hoe we data moeten ophalen.
 
 * Welke obstakels zijn er bij je huidige taken?
 
-**Amir:** 
+Nog niet iedereen zit in de hygraph van de opdrachtgever.
 
-**Demi:** 
+**Amir:** Het responsive maken blijft moeilijk. De upload button om de video te uploaden kan nog niet gestyled. 
 
-**Tristan:**
+**Demi:** Demi is er nog steeds niet achter hoe de queries in het bestand gezet moeten worden, en welke extensie de aparte pagina nodig heeft.
+
+**Tristan:** Tristan is ziek en dat is voor hem een obstakel.
 
 ## Bronnen
 
