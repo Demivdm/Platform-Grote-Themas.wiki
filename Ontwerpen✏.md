@@ -31,6 +31,12 @@ Toen de eerste versie van het design klaar was hebben de opdrachtgever hiervan o
 
 Klik [hier](https://www.figma.com/file/xnpcOdMbPP6L1RTVPIAsKC/Platform-Grote-Thema's-prototype?type=design&node-id=0-1&mode=design&t=hzLggzpPDvLiwPuq-0) voor de link naar Figma.
 
+## Break down
+
+Demi heeft een breakdown gemaakt voor de homepage met de werkvormen. Er is gekeken welke elementen er op de pagina zijn, en hoe de sections worden opgebouwd.
+
+![WhatsApp Image 2023-10-09 at 16 36 10](https://github.com/Demivdm/Platform-Grote-Themas/assets/112861166/485292cd-4470-4ab4-b954-ab9064fb8880)
+
 ## Bronnen
 
 [contrast ratio](https://www.siegemedia.com/contrast-ratio)
