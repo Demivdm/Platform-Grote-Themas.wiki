@@ -59,6 +59,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 
 Eerst moest ik erachter komen hoe Hygraph werkt. Na wat stoeien met het programma kwam ik erachter dat je eerst een model moet maken. In dit model kan je dan vervolgens de gemaakte componenten toevoegen. Daarna kan je de content invullen bij "content" dan krijg je het aangemaakte model te zien. Vervolgens kan je publishen, dan krijg je de pagina ook bij assets te zien. En dan moet je het nog via assets publishen? Dat is niet helemaal het geval volgens mij is assets alleen voor de afbeeldingen?
 
+### Data ophalen met graphql
+
 .env bestand staan alle linkjes naar hygraph zelf. Je maakt in het .env bestand een variabel aan met de linkjes naar de cms. de hygraph link komt uit project settings bij de api content. De link is een endpoint. verschil tussen high performance en normale hygraph. latency is vertraging, de high performance is sneller. 
 
 je importeert eerst de graphql package.  In een js bestand wordt de link geexporteerd. Er zitten standaard dingen in de package die je aan kunt roepen (zoals gql). Daarna importeer je in een +page.server bestand gql (dit is standaard vanuit de package). Vervolgens importeer je ook weer de hygraph linkjes die je eerder in een variabel hebt gezet. 
@@ -73,6 +75,8 @@ Daarna roep je in een .svelte bestand de data aan door te beginnen met "data" en
 Om data op te halen moet de de js binnen {} staan. Verder moet je # aan het begin zetten voordat je js in svelte kunt gebruiken. Wanneer je iets sluit kun je {/if of else of wat je hebt geopend} gebruiken om te sluiten. 
 
 Switch statement is een soort geupgrade versie van eeen if statement. Zodat je niet de hele tijd if else hoeft te gebruiken. Wanneer er meer dan twee opties zijn gebruik je een switch statement.
+
+### Tips voor Demi
 
  Sveltekit extensie kan handig zijn. Github copilot is ook handig om te gebruiken, 
 
