@@ -168,7 +168,7 @@ we hebben gezamenlijk gekeken naar welke gedeelten van de code we konden hergebr
 
 **Tristan** Tristans obstakel is het maken van de login in javascript.
 
-## 10 oktober 2023
+## 9 oktober 2023
 
 * Wat heb je de afgelopen dagen/vandaag gedaan?
 
@@ -197,6 +197,37 @@ Nog niet iedereen zit in de hygraph van de opdrachtgever.
 **Demi:** Demi is er nog steeds niet achter hoe de queries in het bestand gezet moeten worden, en welke extensie de aparte pagina nodig heeft.
 
 **Tristan:** Tristan is ziek en dat is voor hem een obstakel.
+
+## 11 oktober 2023
+
+* Wat heb je de afgelopen dagen/vandaag gedaan?
+
+
+**Amir:** Amir is verder gegaan met het responsive maken van de website en hij heeft de iconen toegevoegd aan de pagina. De iconen zijn svg's
+
+**Demi:** Demi heeft het design in code gezet.
+
+**Tristan:** Tristan heeft de data opgehaald, en de login is af.
+
+* Wat ga je de komende dagen doen?
+
+Backlog compleet maken
+
+**Amir:** Amir gaat de buttons fixen. Verder met het responsive maken van de website. 
+
+**Demi:** Demi gaat leren data op te halen. De rest van het design afmaken.
+
+**Tristan:** Tristan gaat Demi en Amir uitleggen hoe de data opgehaald kan worden. En eventueel als er nog tijd over is, gaat hij verder met de detailpagina. 
+
+* Welke obstakels zijn er bij je huidige taken?
+
+Amir moet volgende week naar Italie, en dat kan een obstakel zijn voor de komende sprint.
+
+**Amir:** Data versturen is nog een obstakel, maar dat kan ook nog een volgende keer. Er moet nog een extra media query toegevoegd worden voor een tablet versie.
+
+**Demi:** Tijd, stress.
+
+**Tristan:** Geen obstakels voor Tristan
 
 ## Bronnen
 
