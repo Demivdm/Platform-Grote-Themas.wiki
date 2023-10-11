@@ -76,6 +76,8 @@ Om data op te halen moet de de js binnen {} staan. Verder moet je # aan het begi
 
 Switch statement is een soort geupgrade versie van eeen if statement. Zodat je niet de hele tijd if else hoeft te gebruiken. Wanneer er meer dan twee opties zijn gebruik je een switch statement.
 
+Je gebruikt backticks om de query heen om de data op te halen. De query is een string waardoor het tussen backticks moet. Door backticks te gebruiken kan je ook nog variabele toevoegen en deze in de svelte pagina binnen backticks aanroepen. 
+
 ### Tips voor Demi
 
  Sveltekit extensie kan handig zijn. Github copilot is ook handig om te gebruiken, 
