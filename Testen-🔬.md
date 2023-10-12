@@ -4,7 +4,7 @@
 
 ### Meeting Irene 12 oktober 2023
 
-Je moet op meerdere categorieën kunnen filteren. Tags  misschien onder video ipv onderaan, dit kunnen we laten testen door collega's van Irene.  formulier mag meer bovenaan de pagina. (tekstuele tips) Upload formulier veranderen upload werkvorm . "Naam van de video" ipv "beschrijving van de video". Optie om pdf bestanden toe te voegen verduidelijken. max drie extra bestanden laten toevoegen. Video moet verplicht worden (dit aangeven met een sterretje of op een andere manier), de bestanden toevoegen is optioneel. Het ziet er goed uit qua design, het is een meer gebruikersvriendelijk design. 
+Je moet op meerdere categorieën kunnen filteren(misschien visueel aangeven dmv checkbox). Tags  misschien onder video ipv onderaan, dit kunnen we laten testen door collega's van Irene.  formulier mag meer bovenaan de pagina. (tekstuele tips) Upload formulier veranderen upload werkvorm . "Naam van de video" ipv "beschrijving van de video". Optie om pdf bestanden toe te voegen verduidelijken. max drie extra bestanden laten toevoegen. Video moet verplicht worden (dit aangeven met een sterretje of op een andere manier), de bestanden toevoegen is optioneel. Het ziet er goed uit qua design, het is een meer gebruikersvriendelijk design. 
 
 ## Login
 Tristan heeft op een aantal punten de login page getest:
