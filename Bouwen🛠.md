@@ -1,10 +1,5 @@
 # Bouwen
 
-
-
-## Feedback van joost
-Api id allemaal engels en het cms gedeelte kan de werkvormen gewoon nederlands. Probeer de code allemaal engels te houden.
-
 ## Setup
 We zijn dit project begonnen met de setup van een SvelteKit project. Dit hebben wij gedaan met behulp van de volgende commands:
 ```
