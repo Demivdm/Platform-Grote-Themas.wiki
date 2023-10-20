@@ -52,7 +52,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 
 ## Demi's bouw proces
 
-Eerst moest ik erachter komen hoe Hygraph werkt. Na wat stoeien met het programma kwam ik erachter dat je eerst een model moet maken. In dit model kan je dan vervolgens de gemaakte componenten toevoegen. Daarna kan je de content invullen bij "content" dan krijg je het aangemaakte model te zien. Vervolgens kan je publishen, dan krijg je de pagina ook bij assets te zien. En dan moet je het nog via assets publishen? Dat is niet helemaal het geval volgens mij is assets alleen voor de afbeeldingen?
+Eerst moest ik erachter komen hoe Hygraph werkt. Na wat stoeien met het programma kwam ik erachter dat je eerst een model moet maken. In dit model kan je dan vervolgens de gemaakte componenten toevoegen. Daarna kan je de content invullen bij "content" dan krijg je het aangemaakte model te zien. Vervolgens kan je publishen, dan krijg je de pagina ook bij assets te zien. Uit de api playground kreeg ik de queries. Maar vanaf dat punt wist ik niet meer hoe ik verder moest. Ik heb nog een aantal dingen uitgeprobeerd maar niks leek echt te werken. Uiteindelijk heb ik Tristan gevraagd of hij wilde uitleggen hoe je data op kunt halen. Op 11 oktober zijn Tristan, Amir en ik bij een groot scherm gaan zitten zodat Tristan kon uitleggen hoe de data opgehaald moest worden. Onder "Data ophalen met graphql" heb ik mijn aantekeningen gemaakt van wat Tristan heeft laten zien. Verder heb ik vragen gesteld en de antwoorden hierop bij het volgende kopje gedocumenteerd.
 
 ### Data ophalen met graphql
 
