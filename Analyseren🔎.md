@@ -82,4 +82,10 @@ Ik en Demi zijn begonnen met het inventariseren van alle pagina's vervolgens heb
 
 ![datamodel](https://github.com/Demivdm/Platform-Grote-Themas/assets/112861166/5f3eb9d1-0032-442a-a80e-374931b3c487)
 
+## Code conventies
+
+* We maken gebruik van kebab casing.
+* We maken gebruik van 1 bestand voor het globaal toevoegen van de kleuren.
+
+
 
