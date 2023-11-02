@@ -86,6 +86,7 @@ Ik en Demi zijn begonnen met het inventariseren van alle pagina's vervolgens heb
 
 * We maken gebruik van kebab casing.
 * We maken gebruik van 1 bestand voor het globaal toevoegen van de kleuren.
+* Aan de hand van comments code uitleggen boven de regel code.
 
 
 
